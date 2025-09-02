@@ -1,5 +1,6 @@
 Welcome to the SecureRoute-App wiki!
 
+
 App Development Outline – Term Project
 I. Project Description
 •	App Title: SecureRoute – A Privacy-Focused Navigation App
