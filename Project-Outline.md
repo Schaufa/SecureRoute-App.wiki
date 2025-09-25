@@ -47,3 +47,12 @@ VI. Design (Wireframes)
 •	Settings: VPN toggle, data permissions, encryption preferences
 •	History: Encrypted route logs with timestamp filtering
 
+
+
+
+
+Changes This Week (v1.3)
+- Refactored SQLite helper class for modularity and version control.
+- Added forensic logging module to track permission changes and message access.
+- Updated wireframes to reflect new forensic features.
+- Pushed changes to GitHub with commit: `Week 4 Update: SQLite refactor + forensic logging`
